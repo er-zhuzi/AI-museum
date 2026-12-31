@@ -1,0 +1,98 @@
+:root:root {
+  --el-color-primary: #9e2b25;
+  --el-color-primary-light-3: #bb6b66;
+  --el-color-primary-light-5: #cf9592;
+  --el-color-primary-light-7: #e2bfbe;
+  --el-color-primary-light-8: #ecd5d3;
+  --el-color-primary-light-9: #f5eae9;
+  --el-color-primary-dark-2: #7e221e;
+  --el-font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+/* 馆标 */
+.seal {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  color: #fff6e3;
+  font-family: var(--serif);
+  font-size: 20px;
+  background: linear-gradient(145deg, #b4362d, #7d1d19);
+}
+
+.seal.large {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  font-size: 28px;
+}
+
+/* 管理端各页面共用的版式 */
+.panel {
+  padding: 20px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(31, 23, 18, 0.08);
+}
+
+.panel h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+/* 数量卡片 */
+.stat {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* 只匹配标签文字，避免影响卡片里按钮上的字 */
+.stat > span,
+.stat header > span {
+  color: #909399;
+  font-size: 13px;
+}
+
+.stat strong {
+  font-size: 28px;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.toolbar .el-input {
+  width: 280px;
+}
+
+.toolbar .push {
+  margin-left: auto;
+}
+
+.thumb {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: #efe6d4;
+}
+
+.thumb-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.el-pagination {
+  justify-content: flex-end;
+  margin-top: 16px;
+}

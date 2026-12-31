@@ -1,0 +1,30 @@
+# 依赖和虚拟环境
+node_modules/
+.venv/
+
+# 编译和构建产物
+target/
+dist/
+__pycache__/
+*.py[cod]
+
+# 运行时生成的数据
+backend/java-service/uploads/
+backend/java-service/speech-cache/
+*.log
+
+# 密钥和本地配置
+.env
+.env.*
+!.env.example
+application-local.yml
+
+# IDE（里面有本机路径和数据库连接信息）
+.idea/
+.vscode/
+*.iml
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store

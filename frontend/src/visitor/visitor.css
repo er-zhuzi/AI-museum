@@ -1,0 +1,44 @@
+/* 让 Vant 组件使用品牌色，多写一个 :root 是为了盖过组件库的默认值 */
+:root:root {
+  --van-primary-color: var(--red);
+  --van-text-color: var(--ink);
+  --van-background: var(--paper);
+  --van-background-2: var(--card);
+  --van-border-color: var(--line);
+  --van-search-content-background: var(--card);
+  --van-tabbar-background: var(--card);
+  --van-tabbar-item-active-background: transparent;
+  --van-nav-bar-background: var(--paper);
+  --van-nav-bar-icon-color: var(--ink);
+  --van-nav-bar-title-text-color: var(--ink);
+}
+
+/* 页面骨架：固定头部 + 可滚动内容 */
+.view {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 4px 16px 96px;
+  scrollbar-width: none;
+}
+
+/* 藏品页顶部大图 */
+.hero {
+  height: 280px;
+  margin: 0 -16px;
+  background: radial-gradient(circle, #fbf6ea, #e6dac2);
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}

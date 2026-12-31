@@ -1,0 +1,45 @@
+/* 两端共用：品牌色和全局重置 */
+:root {
+  --paper: #f7f2e9;
+  --card: #fffdf8;
+  --ink: #2c221b;
+  --muted: #8b7d6b;
+  --line: #e8dfcf;
+  --red: #9e2b25;
+  --gold: #b08d57;
+  --serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STZhongsong', 'SimSun', serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  color: var(--ink);
+  font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input {
+  color: inherit;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+}
